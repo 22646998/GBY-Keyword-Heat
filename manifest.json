@@ -1,0 +1,32 @@
+{
+  "name": "GBY-Keyword Heat",
+  "identifier": "local.gby.sketch.heat",
+  "version": "0.1.8",
+  "description": "按关键词和热度生成透明背景的趋势图，支持批量粘贴、原位标注和选中更新。",
+  "author": "GBY",
+  "icon": "icon.png",
+  "commands": [
+    {
+      "identifier": "heat.open",
+      "name": "关键词热度表侧栏",
+      "script": "main.js",
+      "handler": "onRun"
+    },
+    {
+      "identifier": "heat.resize",
+      "name": "同步图表字号",
+      "script": "main.js",
+      "handlers": {
+        "actions": {
+          "LayersResized": "heatResizeAction"
+        }
+      }
+    }
+  ],
+  "menu": {
+    "title": "GBY-Keyword Heat",
+    "items": [
+      "heat.open"
+    ]
+  }
+}
