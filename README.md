@@ -2,7 +2,7 @@
 
 让关键词跟着趋势走，直接拖动数据点。
 
-**[下载 GBY-Keyword Heat v0.1.8（ZIP）](https://github.com/22646998/GBY-Keyword-Heat/raw/refs/heads/main/GBY-Keyword-Heat-0.1.8.zip)**　·　适用于 macOS 上的 Sketch
+**[下载 GBY-Keyword Heat v0.1.8（ZIP）](https://github.com/22646998/GBY-Keyword-Heat/releases/download/v0.1.8/GBY-Keyword-Heat-0.1.8.zip)**　·　适用于 macOS 上的 Sketch
 
 ![GBY-Keyword Heat v0.1.8 的关键词热度图面板与示例](preview.png)
 
