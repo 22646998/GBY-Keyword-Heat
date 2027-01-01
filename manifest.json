@@ -1,7 +1,7 @@
 {
   "name": "GBY-Keyword Heat",
   "identifier": "local.gby.sketch.heat",
-  "version": "0.1.8",
+  "version": "0.1.9",
   "description": "按关键词和热度生成透明背景的趋势图，支持批量粘贴、原位标注和选中更新。",
   "author": "GBY",
   "icon": "icon.png",
@@ -28,5 +28,7 @@
     "items": [
       "heat.open"
     ]
-  }
+  },
+  "appcast": "https://raw.githubusercontent.com/22646998/GBY-Keyword-Heat/main/appcast.json",
+  "homepage": "https://github.com/22646998/GBY-Keyword-Heat"
 }
